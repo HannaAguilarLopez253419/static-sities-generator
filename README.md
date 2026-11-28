@@ -1,0 +1,1 @@
+# static-sities-generator
